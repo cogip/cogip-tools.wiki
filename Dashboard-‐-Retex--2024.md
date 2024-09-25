@@ -6,6 +6,7 @@
 # Robot
 
 - [gdo] Il manque de la répétabilité dans les menus, l'ordre étant parfois différent, c'est pas évident dans les moments de matchs. je sais que c'est lié à l'ordre d'arriver des menus mais ca reste pénible quand tu as 3 minutes sur la table et que tu cherches ton menu
+  - [sda] Je peux les ranger dans l'ordre alphabétique (ascendant ou descendant), comme tu préfères.
 - [gdo] Certains menus devraient être en onglets, comme l'a fait remonter Paul, les actuators osef de voir la table, vaut mieux occuper toute la page.
 - [gdo]j'aimerais voir un widget sur l'état de la batterie
 - [gdo]un onglet avec l'état des firmwares
