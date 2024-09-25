@@ -22,5 +22,5 @@
     - [sda] Corrigé
 - [eco] Il faut un moyen d'interrompre le wizard si on s'est trompé (sur PC on fait juste un refresh de la page pour enlever la modal mais on  ne peut pas sur le robot).
     - [sda] Corrigé
-[ ] [gdo] la croix de fermeture n'apparait sur aucune fenêtre
+- [gdo] la croix de fermeture n'apparait sur aucune fenêtre
     - [sda] Par fenètre, tu entends modal ? 
