@@ -18,5 +18,8 @@
   - je reboot le robot
   - je clique sur un des sous menu encore à l'écran, tout le dashboard est planté
 - [eco] Les modals du wizard prennent toutes la hauteur de l'écran et le bout send dépasse du bas de l'écran, mais s'il n'y a quasiment rien dans la modal.
+    - [sda] Corrigé
 - [eco] Il faut un moyen d'interrompre le wizard si on s'est trompé (sur PC on fait juste un refresh de la page pour enlever la modal mais on  ne peut pas sur le robot).
+    - [sda] Corrigé
 - [gdo] la croix de fermeture n'apparait sur aucune fenêtre
+    - [sda] Par fenètre, tu entends modal ? 
