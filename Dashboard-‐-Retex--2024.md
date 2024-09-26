@@ -9,9 +9,12 @@
   - [sda] Je peux les ranger dans l'ordre alphabétique (ascendant ou descendant), comme tu préfères, en gardant "Exit Menu" en premier bouton.
 - [gdo] Certains menus devraient être en onglets, comme l'a fait remonter Paul, les actuators osef de voir la table, vaut mieux occuper toute la page.
 - [gdo]j'aimerais voir un widget sur l'état de la batterie
-- [gdo]un onglet avec l'état des firmwares
+  - [sda] Il faut que la socket m'envoie ça :p 
+- [gdo]un onglet avec l'état des firmwares 
+  - [sda] Il faut que la socket m'envoie ça :p 
 - [gdo]des codes/messages d'erreur parlant
-- [gdo] La gestion sur le dashboard des actuators comme dans le monitor serait bien, avec des cursors par exemple. pour le mécano c'est compliqué de régler les actionneurs avec le monitor.
+- [gdo] La gestion sur le dashboard des actuators comme dans le monitor serait bien, avec des cursors par exemple. pour le mécano c'est compliqué de régler les actionneurs avec le monitor. 
+  - [sda] Il faut que la socket m'envoie ça :p 
 - gdo Les boutons sont trop petits surtout pour mes gros doigts
 - [gdo] les stratégies c'est tout petit à sélectionner la checkbox, idem pour les autres menus du genre.
 - [gdo] plantage du dashboard:
