@@ -23,4 +23,4 @@
 - [eco] Il faut un moyen d'interrompre le wizard si on s'est trompé (sur PC on fait juste un refresh de la page pour enlever la modal mais on  ne peut pas sur le robot).
     - [sda] Corrigé, le bouton de refresh doit apparaître par dessus tout élement afin de pouvoir faire un refresh.
 - [gdo] la croix de fermeture n'apparait sur aucune fenêtre
-    - [sda] Si ce n'est pas un Wizard, une croix apparait sur la modal pour la fermer.
+    - [sda] Si ce n'est pas un Wizard, une croix apparait sur la modal pour la fermer. A l'heure actuelle, cette croix apparait selon le contenu du titre de la modal (s'il contient "Wizard" ou pas dedans)
