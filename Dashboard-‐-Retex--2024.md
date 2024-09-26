@@ -6,7 +6,7 @@
 # Robot
 
 - [gdo] Il manque de la répétabilité dans les menus, l'ordre étant parfois différent, c'est pas évident dans les moments de matchs. je sais que c'est lié à l'ordre d'arriver des menus mais ca reste pénible quand tu as 3 minutes sur la table et que tu cherches ton menu
-  - [sda] Je peux les ranger dans l'ordre alphabétique (ascendant ou descendant), comme tu préfères.
+  - [sda] Je peux les ranger dans l'ordre alphabétique (ascendant ou descendant), comme tu préfères, en gardant "Exit Menu" en premier bouton.
 - [gdo] Certains menus devraient être en onglets, comme l'a fait remonter Paul, les actuators osef de voir la table, vaut mieux occuper toute la page.
 - [gdo]j'aimerais voir un widget sur l'état de la batterie
 - [gdo]un onglet avec l'état des firmwares
@@ -20,8 +20,7 @@
   - je clique sur un des sous menu encore à l'écran, tout le dashboard est planté
     - [sda] J'implémente le correctif suivant : en cas de déconnection de la WebSocket, le dashboard essaie de se reconnecter et une modal d'erreur empêche l'utilisateur de continuer à utiliser le dashboard.
 - [eco] Les modals du wizard prennent toutes la hauteur de l'écran et le bout send dépasse du bas de l'écran, mais s'il n'y a quasiment rien dans la modal.
-    - [sda] Corrigé
 - [eco] Il faut un moyen d'interrompre le wizard si on s'est trompé (sur PC on fait juste un refresh de la page pour enlever la modal mais on  ne peut pas sur le robot).
-    - [sda] Corrigé
+    - [sda] Corrigé, le bouton de refresh doit apparaître par dessus tout élement afin de pouvoir faire un refresh.
 - [gdo] la croix de fermeture n'apparait sur aucune fenêtre
-    - [sda] Par fenètre, tu entends modal ? 
+    - [sda] Si ce n'est pas un Wizard, une croix apparait sur la modal pour la fermer.
